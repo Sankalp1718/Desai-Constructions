@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f2eb" />
+    <meta
+      name="description"
+      content="Stay somewhere that feels like a story. Discover thoughtful stays and warm hospitality with Casa Solara."
+    />
+    <title>Casa Solara — Stay a little closer to wonder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      A little more sunshine in every stay <span aria-hidden="true">✦</span> Save 15% on your first escape
+    </div>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Casa Solara home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>casa <strong>solara</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#stays">Our stays</a>
+        <a href="#story">Our story</a>
+        <a href="#experiences">Experiences</a>
+      </nav>
+      <div class="header-actions">
+        <button class="text-button" id="account-button" type="button">Sign in</button>
+        <a class="button button-dark header-cta" href="#booking">Find your stay <span aria-hidden="true">↗</span></a>
+        <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="Sunlit Mediterranean villa overlooking the sea"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light"><span></span> A stay with a little more soul</p>
+          <h1 id="hero-title">Stay a little<br />closer to <em>wonder.</em></h1>
+          <p class="hero-copy">The kind of places that make you forget what day it is. Find your somewhere.</p>
+          <a class="button button-light" href="#stays">Explore our stays <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="sun-icon">☼</span> Thoughtfully found. Lovingly hosted.</div>
+        <div class="hero-counter">01 <span></span> 04</div>
+      </section>
+
+      <section class="booking-wrap" id="booking" aria-label="Search for a stay">
+        <form class="booking-bar" id="booking-form">
+          <label class="booking-field">
+            <span class="field-icon">⌖</span>
+            <span class="field-content"><span class="field-label">Where to?</span>
+              <select id="destination" name="destination" required>
+                <option value="">Choose a destination</option>
+                <option value="Amalfi Coast">Amalfi Coast, Italy</option>
+                <option value="Marrakech">Marrakech, Morocco</option>
+                <option value="Algarve">Algarve, Portugal</option>
+                <option value="Paros">Paros, Greece</option>
+              </select>
+            </span>
+          </label>
+          <label class="booking-field">
+            <span class="field-icon">▦</span>
+            <span class="field-content"><span class="field-label">Check in</span>
+              <input id="check-in" name="checkIn" type="date" required />
+            </span>
+          </label>
+          <label class="booking-field">
+            <span class="field-icon">▦</span>
+            <span class="field-content"><span class="field-label">Check out</span>
+              <input id="check-out" name="checkOut" type="date" required />
+            </span>
+          </label>
+          <label class="booking-field">
+            <span class="field-icon">♙</span>
+            <span class="field-content"><span class="field-label">Who's coming?</span>
+              <select id="guests" name="guests">
+                <option value="2">2 guests</option>
+                <option value="1">1 guest</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+              </select>
+            </span>
+          </label>
+          <button class="search-button" type="submit" aria-label="Search stays">⌕</button>
+        </form>
+        <p class="form-feedback" id="booking-feedback" aria-live="polite"></p>
+      </section>
+
+      <section class="intro section-shell" id="story">
+        <div class="intro-label"><span class="eyebrow">A different kind of getaway</span></div>
+        <div class="intro-copy">
+          <h2>Not just a place to sleep.<br /><em>A place to feel something.</em></h2>
+          <p>Little hideaways with big heart. Each Casa Solara stay is handpicked for its character, its people, and that hard-to-describe feeling of being exactly where you belong.</p>
+          <a class="underlined-link" href="#experiences">The Casa Solara feeling <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="intro-stamp" aria-hidden="true"><span>MADE FOR</span><strong>the<br />moments<br />in between</strong><span>✳ &nbsp; SINCE 2018</span></div>
+      </section>
+
+      <section class="stays-section section-shell" id="stays">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Places with a point of view</p>
+            <h2>Find your <em>somewhere.</em></h2>
+          </div>
+          <a class="underlined-link" href="#booking">See all stays <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="stay-grid">
+          <article class="stay-card">
+            <a class="stay-photo photo-amalfi" href="#booking" aria-label="Explore Casa Mare in the Amalfi Coast"></a>
+            <button class="save-button" type="button" aria-label="Save Casa Mare" data-save>♡</button>
+            <div class="stay-meta"><span>AMALFI COAST, ITALY</span><span>★ 4.98</span></div>
+            <div class="stay-title"><h3>Casa Mare</h3><span>From €240 / night</span></div>
+            <p>Salt air, slow mornings & a sea-view terrace.</p>
+          </article>
+          <article class="stay-card">
+            <a class="stay-photo photo-marrakech" href="#booking" aria-label="Explore Riad Saffron in Marrakech"></a>
+            <button class="save-button" type="button" aria-label="Save Riad Saffron" data-save>♡</button>
+            <div class="stay-meta"><span>MARRAKECH, MOROCCO</span><span>★ 4.96</span></div>
+            <div class="stay-title"><h3>Riad Saffron</h3><span>From €180 / night</span></div>
+            <p>A quiet courtyard tucked inside the medina.</p>
+          </article>
+          <article class="stay-card">
+            <a class="stay-photo photo-algarve" href="#booking" aria-label="Explore Casa do Vale in the Algarve"></a>
+            <button class="save-button" type="button" aria-label="Save Casa do Vale" data-save>♡</button>
+            <div class="stay-meta"><span>ALGARVE, PORTUGAL</span><span>★ 4.99</span></div>
+            <div class="stay-title"><h3>Casa do Vale</h3><span>From €210 / night</span></div>
+            <p>Cliffside days and long lunches in the sun.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience-section" id="experiences">
+        <div class="experience-image"></div>
+        <div class="experience-copy">
+          <p class="eyebrow eyebrow-light">The little things are the big things</p>
+          <h2>Come as a guest.<br /><em>Leave like a local.</em></h2>
+          <p>Our hosts know the bakery that opens early, the cove no one tags, and the table you’ll talk about for years. That’s the Casa Solara difference.</p>
+          <a class="button button-outline" href="#story">Get to know us <span aria-hidden="true">↗</span></a>
+          <span class="experience-doodle" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="quote-section section-shell">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote>It felt less like checking into a hotel and more like being let in on a beautiful little secret.</blockquote>
+        <p>SOFIA & JAMES <span>·</span> CASA MARE, JUNE 2025</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="wordmark footer-brand" href="#"><span class="brand-mark" aria-hidden="true">✳</span><span>casa <strong>solara</strong></span></a>
+        <p>Good places. Good people.<br />Stories worth taking home.</p>
+        <div class="footer-links"><a href="#stays">Our stays</a><a href="#story">Our story</a><a href="mailto:hello@casasolara.example">Say hello</a></div>
+        <button class="footer-signin" type="button" id="footer-account-button">Sign in / Join us ↗</button>
+      </div>
+      <div class="footer-bottom"><span>© 2026 CASA SOLARA. MADE WITH A LITTLE SUNSHINE.</span><span>INSTAGRAM &nbsp; · &nbsp; PINTEREST</span></div>
+    </footer>
+
+    <dialog class="auth-dialog" id="auth-dialog" aria-labelledby="auth-title">
+      <form class="auth-card" id="auth-form">
+        <button class="dialog-close" type="button" id="close-dialog" aria-label="Close">×</button>
+        <span class="brand-mark auth-mark" aria-hidden="true">✳</span>
+        <p class="eyebrow">A warmer welcome</p>
+        <h2 id="auth-title">Come on <em>in.</em></h2>
+        <p class="auth-description">Sign in or create an account to save your favourite stays and plan your next escape.</p>
+        <label class="auth-label" for="auth-email">Email address</label>
+        <input id="auth-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+        <label class="auth-label" for="auth-password">Password</label>
+        <input id="auth-password" name="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required />
+        <div class="auth-actions">
+          <button class="button button-dark" id="sign-in-button" type="button">Sign in</button>
+          <button class="button button-terracotta" id="sign-up-button" type="button">Create account</button>
+        </div>
+        <p class="auth-feedback" id="auth-feedback" aria-live="polite"></p>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
