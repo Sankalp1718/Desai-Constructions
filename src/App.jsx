@@ -171,7 +171,7 @@ function App() {
           <div className="contact-info">
             <p className="eyebrow">Start your project</p><h2>Let’s build something<br /><em>that lasts.</em></h2>
             <p>Share what you need. Our team will help you take the next step with clarity.</p>
-            <div className="contact-detail"><MapPin /><span><small>LOCATION</small><a href={BUSINESS.mapUrl} target="_blank" rel="noreferrer">Belagavi, Karnataka, India</a></span></div>
+            <div className="contact-detail"><MapPin /><span><small>EXACT LOCATION</small><a href={BUSINESS.mapUrl} target="_blank" rel="noreferrer">Open in Google Maps <ChevronRight size={14} /></a></span></div>
             {BUSINESS.phone && <div className="contact-detail"><Phone /><span><small>PHONE / WHATSAPP</small><a href={`tel:${BUSINESS.phone.replace(/[^0-9+]/g, '')}`}>{BUSINESS.phone}</a></span></div>}
             {BUSINESS.email && <div className="contact-detail"><Mail /><span><small>EMAIL</small><a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a></span></div>}
             <div className="contact-detail"><Phone /><span><small>BUSINESS HOURS</small>{BUSINESS.hours}</span></div>

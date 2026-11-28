@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sankalp1718.github.io/casa-solara/sitemap.xml
