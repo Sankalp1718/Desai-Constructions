@@ -1,0 +1,37 @@
+{
+  "name": "desai-construction",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Desai Construction business website for Belagavi.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sankalp1718/casa-solara.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sankalp1718/casa-solara/issues"
+  },
+  "homepage": "https://github.com/Sankalp1718/casa-solara#readme",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.0",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.83.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19"
+  }
+}
