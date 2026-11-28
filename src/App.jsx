@@ -3,9 +3,12 @@ import { motion } from 'framer-motion'
 import { ArrowRight, BrickWall, Check, ChevronRight, Mail, MapPin, Menu, PaintRoller, Phone, Quote, Send, X } from 'lucide-react'
 
 const BUSINESS = {
-  phone: '',
-  email: '',
+  phone: '+91 7975384300',
+  phoneWhatsApp: '917975384300',
+  email: 'suhasdesai28@gmail.com',
   location: 'Belagavi, Karnataka, India',
+  mapUrl: 'https://maps.app.goo.gl/iCSfm5c9xLwu1P5U6',
+  hours: 'Monday–Friday, 9:00 AM–6:00 PM',
 }
 
 const image = (id, width = 1200) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=86`
@@ -48,12 +51,11 @@ function App() {
     if (!form.service) return setFeedback('Please select a service.')
 
     const text = `Hello Desai Construction,\n\nName: ${form.name}\nPhone: ${form.phone}\nService: ${form.service}\nMessage: ${form.message || '—'}`
-    const phone = BUSINESS.phone.replace(/[^0-9]/g, '')
-    window.open(phone ? `https://wa.me/${phone}?text=${encodeURIComponent(text)}` : `https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer')
+    window.open(`https://wa.me/${BUSINESS.phoneWhatsApp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer')
     setFeedback('Your enquiry is ready to send on WhatsApp.')
   }
 
-  const whatsappHref = `https://wa.me/${BUSINESS.phone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello Desai Construction, I would like to make an enquiry.')}`
+  const whatsappHref = `https://wa.me/${BUSINESS.phoneWhatsApp}?text=${encodeURIComponent('Hello Desai Construction, I would like to make an enquiry.')}`
 
   return (
     <div className="site">
@@ -169,9 +171,10 @@ function App() {
           <div className="contact-info">
             <p className="eyebrow">Start your project</p><h2>Let’s build something<br /><em>that lasts.</em></h2>
             <p>Share what you need. Our team will help you take the next step with clarity.</p>
-            <div className="contact-detail"><MapPin /><span><small>LOCATION</small>Belagavi, Karnataka, India</span></div>
-            {BUSINESS.phone && <div className="contact-detail"><Phone /><span><small>PHONE</small>{BUSINESS.phone}</span></div>}
-            {BUSINESS.email && <div className="contact-detail"><Mail /><span><small>EMAIL</small>{BUSINESS.email}</span></div>}
+            <div className="contact-detail"><MapPin /><span><small>LOCATION</small><a href={BUSINESS.mapUrl} target="_blank" rel="noreferrer">Belagavi, Karnataka, India</a></span></div>
+            {BUSINESS.phone && <div className="contact-detail"><Phone /><span><small>PHONE / WHATSAPP</small><a href={`tel:${BUSINESS.phone.replace(/[^0-9+]/g, '')}`}>{BUSINESS.phone}</a></span></div>}
+            {BUSINESS.email && <div className="contact-detail"><Mail /><span><small>EMAIL</small><a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a></span></div>}
+            <div className="contact-detail"><Phone /><span><small>BUSINESS HOURS</small>{BUSINESS.hours}</span></div>
           </div>
           <form className="contact-form" onSubmit={handleSubmit} noValidate>
             <div className="form-row"><label>Name<input value={form.name} onChange={e => setForm({...form, name: e.target.value})} placeholder="Your name" required /></label><label>Phone number<input type="tel" value={form.phone} onChange={e => setForm({...form, phone: e.target.value})} placeholder="Your phone number" required /></label></div>
@@ -186,7 +189,7 @@ function App() {
         <div className="footer-brand"><a className="brand brand-light" href="#home"><span className="brand-mark">DC</span><span><strong>DESAI</strong><small>CONSTRUCTION</small></span></a><p>Quality construction materials and interior painting solutions in Belagavi.</p></div>
         <div><h3>Explore</h3>{navItems.map(([label, id]) => <a key={id} href={`#${id}`}>{label}</a>)}</div>
         <div><h3>Services</h3><a href="#services">Construction Materials</a><a href="#services">Interior Painting</a><a href="#services">Colour Solutions</a></div>
-        <div><h3>Get in touch</h3><p>Belagavi, Karnataka, India</p>{BUSINESS.phone && <p>{BUSINESS.phone}</p>}<a className="footer-whatsapp" href={BUSINESS.phone ? whatsappHref : '#contact'}>WhatsApp enquiry <ArrowRight size={15} /></a></div>
+        <div><h3>Get in touch</h3><a href={BUSINESS.mapUrl} target="_blank" rel="noreferrer">Belagavi, Karnataka, India</a>{BUSINESS.phone && <a href={`tel:${BUSINESS.phone.replace(/[^0-9+]/g, '')}`}>{BUSINESS.phone}</a>}<p>{BUSINESS.hours}</p><a className="footer-whatsapp" href={whatsappHref} target="_blank" rel="noreferrer">WhatsApp enquiry <ArrowRight size={15} /></a></div>
         <div className="footer-bottom"><span>© {new Date().getFullYear()} Desai Construction</span><span>Belagavi, Karnataka</span></div>
       </footer>
 
