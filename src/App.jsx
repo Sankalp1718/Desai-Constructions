@@ -28,7 +28,7 @@ const materials = [
 ]
 
 const projects = [
-  { title: 'Residential Exterior', type: 'Construction & Finishing', image: image('photo-1600585154340-be6161a56a0c') },
+  { title: 'Construction Work in Progress', type: 'Structural Project', image: './images/worksite.png' },
   { title: 'Modern Living Interior', type: 'Interior Painting', image: image('photo-1600210492486-724fe5c67fb0') },
   { title: 'Contemporary Residence', type: 'Materials & Finishing', image: image('photo-1600607687920-4e2a09cf159d') },
   { title: 'Warm Dining Space', type: 'Interior Colour Solution', image: image('photo-1600566753190-17f0baa2a6c3') },
@@ -102,7 +102,7 @@ function App() {
             <h2>From strong foundations to<br /><em>finishes that feel like home.</em></h2>
           </motion.div>
           <motion.div className="about-grid" initial="hidden" whileInView="visible" viewport={{ once: true, amount: .2 }} variants={fadeUp}>
-            <div className="about-image"><img src={image('photo-1504307651254-35680f356dfd', 900)} alt="Construction professional working on a building project" /></div>
+            <div className="about-image"><img src="./images/owner.jpe" alt="Desai Construction team at a building project" /></div>
             <div className="about-copy">
               <span className="chapter">01 — OUR APPROACH</span>
               <p>Desai Construction brings materials and interior finishing together under one dependable name. Based in Belagavi, we help homeowners, builders and businesses move projects forward with practical guidance and quality-focused service.</p>
