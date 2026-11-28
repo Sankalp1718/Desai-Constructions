@@ -29,9 +29,9 @@ const materials = [
 
 const projects = [
   { title: 'Construction Work in Progress', type: 'Structural Project', image: './images/worksite.png' },
-  { title: 'Modern Living Interior', type: 'Interior Painting', image: image('photo-1600210492486-724fe5c67fb0') },
-  { title: 'Contemporary Residence', type: 'Materials & Finishing', image: image('photo-1600607687920-4e2a09cf159d') },
-  { title: 'Warm Dining Space', type: 'Interior Colour Solution', image: image('photo-1600566753190-17f0baa2a6c3') },
+  { title: 'Residence Under Construction', type: 'Construction Project', image: './images/project-2.jpe' },
+  { title: 'Interior Structure in Progress', type: 'Interior & Finishing', image: './images/project-3.jpe' },
+  { title: 'Warm Dining Space', type: 'Interior Inspiration', image: image('photo-1600566753190-17f0baa2a6c3') },
 ]
 
 const fadeUp = { hidden: { opacity: 0, y: 24 }, visible: { opacity: 1, y: 0 } }
